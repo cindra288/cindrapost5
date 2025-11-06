@@ -1,0 +1,26 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_marginRight="8dp">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/imgStory"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/nailong"
+        app:shapeAppearanceOverlay="@style/RoundImage"
+        app:strokeWidth="2dp"
+        app:strokeColor="@color/black"/>
+
+    <TextView
+        android:id="@+id/txtStoryUser"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:layout_marginTop="4dp"
+        android:textColor="#000"/>
+</LinearLayout>

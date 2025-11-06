@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="imgPreview" type="id" />
+    <item name="etNama" type="id" />
+    <item name="etCaption" type="id" />
+    <item name="btnUpload" type="id" />
+    <item name="action_edit" type="id" />
+    <item name="action_delete" type="id" />
+    <item name="editPost" type="id" />
+    <item name="deletePost" type="id" />
+</resources>
